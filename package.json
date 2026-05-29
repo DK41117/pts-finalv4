@@ -1,0 +1,21 @@
+{
+  "name": "pts-finalv4",
+  "version": "1.0.0",
+  "description": "Precision Tech Solutions - Professional Vehicle Installation",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build step required'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "gps",
+    "dashcam",
+    "vehicle-installation"
+  ],
+  "author": "Precision Tech Solutions",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
