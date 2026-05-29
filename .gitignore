@@ -1,0 +1,5 @@
+# Dependencies
+node_modules/
+
+# Build artifacts (keep dist/ as it contains the analytics bundle)
+# We're keeping dist/ tracked because it contains the bundled analytics script
